@@ -16,6 +16,7 @@ Currently hosted applications:
 | Application | Domain | Repository | Deployment docs |
 |---|---|---|---|
 | `playground` | `praguescavengerhunt.cz` | `Jeniczech/playground` | `DEPLOYMENT.md` |
+| `dpf-point` | `dpfpoint.cz` | `Jeniczech/dpf-point` | `DEPLOYMENT.md` |
 
 ---
 
