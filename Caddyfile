@@ -5,3 +5,11 @@ praguescavengerhunt.cz {
 www.praguescavengerhunt.cz {
     redir https://praguescavengerhunt.cz{uri} permanent
 }
+
+dpfpoint.cz {
+    reverse_proxy dpf-point:3000
+}
+
+www.dpfpoint.cz {
+    redir https://dpfpoint.cz{uri} permanent
+}
