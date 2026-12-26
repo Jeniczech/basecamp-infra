@@ -13,3 +13,11 @@ dpfpoint.cz {
 www.dpfpoint.cz {
     redir https://dpfpoint.cz{uri} permanent
 }
+
+ulomu.cz {
+    reverse_proxy u-lomu:3000
+}
+
+www.ulomu.cz {
+    redir https://ulomu.cz{uri} permanent
+}

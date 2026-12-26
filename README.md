@@ -17,6 +17,7 @@ Currently hosted applications:
 |---|---|---|---|
 | `playground` | `praguescavengerhunt.cz` | `Jeniczech/playground` | `DEPLOYMENT.md` |
 | `dpf-point` | `dpfpoint.cz` | `Jeniczech/dpf-point` | `DEPLOYMENT.md` |
+| `u-lomu` | `ulomu.cz` | `Jeniczech/u-lomu` | `README.md` |
 
 ---
 
